@@ -1,0 +1,60 @@
+# =========================
+# Airflow runtime files
+# =========================
+airflow.cfg
+airflow.db
+airflow.db-shm
+airflow.db-wal
+airflow-webserver.pid
+airflow-scheduler.pid
+
+# Auth / generated files
+simple_auth_manager_passwords.json.generated
+
+# Logs
+logs/
+*.log
+
+# =========================
+# Python cache
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# =========================
+# Virtual environments
+# =========================
+venv/
+env/
+airflow_env/
+
+# =========================
+# IDEs
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# S3 / data outputs (optional but recommended)
+# =========================
+*.parquet
+*.csv
+*.json
+
+# =========================
+# Jupyter (if used)
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# Sensitive configs (optional)
+# =========================
+*.env
